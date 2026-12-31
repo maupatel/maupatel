@@ -1,36 +1,30 @@
-# Hi, I'm Maulik Patel 👋
+# Maulik Patel
 
-**Senior Data Analyst at Capital One** in Dallas, TX. Seven years turning data into decisions: analytics, BI, and the automated pipelines that keep them fresh.
+**I build governed AI data products that can refuse.**
 
-- 🏦 Now: **Capital One**, Senior Data Analyst, analytics and data products at a top-10 US bank
-- 📊 Before: **JPMorgan Chase**, Senior Analytics Consultant · **NetJets**, Data Analyst (BI)
-- 🎓 University of Cincinnati grad. Go Bearcats!
-- ⚡ SQL · Python · dashboards and KPI design · ETL/ELT · Streamlit · GitHub Actions · automation
+Senior Data Analyst at Capital One in Dallas, TX, moving toward AI data product work: evals, RAG citations, data contracts, and threshold economics for analytics agents. Seven years across Capital One, JPMorgan Chase, and NetJets.
 
-## 🚀 Projects
+## Proof
 
-| Project | What it does |
+| Project | What it shows |
 |---|---|
-| [**market-pulse**](https://github.com/maupatel/market-pulse) | Self-running daily market-data pipeline on GitHub Actions: fetches, versions, and publishes index data with zero manual steps |
-| [**dfw-apartment-tracker**](https://github.com/maupatel/dfw-apartment-tracker) | Automated pipeline tracking apartment pricing across the DFW market over time |
-| [**stock-oracle**](https://github.com/maupatel/stock-oracle) | Streamlit stock-analysis dashboard with live market data, screeners, and technical indicators |
-| [**live-translator**](https://github.com/maupatel/live-translator) | Real-time, in-browser speech translation |
-| [**Detecting-Fake-News-with-Python**](https://github.com/maupatel/Detecting-Fake-News-with-Python) | Machine-learning classifier that flags fake-news articles using NLP and a supervised text model |
+| [MetricShield](https://github.com/maupatel/metricshield-governed-analytics-agent) | Governed analytics agent that answers with a receipt or refuses by name. RAG eval seed with permission and freshness gates, data contract checker with SLO receipts, CI eval gate. |
+| [Receipt + Triangulate](https://github.com/maupatel/receipt-skill) | Agent skills: no number without metric definition, source, freshness, grain, and permission. Three-direction claim checking with multilingual verification. |
+| [rag-eval-auditor](https://github.com/maupatel/claude-skill-rag-eval-auditor) | Claude Skill for auditing RAG agents: golden cases, retrieval and faithfulness metrics, failure taxonomy, refusal checks, CI gates. |
+| [GoWild Receipt](https://github.com/maupatel/gowild-receipt-extension) | Free open-source Chrome extension for Frontier GoWild holders. Search matrix and true-cost receipt, local only, no scraping. |
+| [market-pulse](https://github.com/maupatel/market-pulse) | Self-running daily market data pipeline on GitHub Actions. |
+| [dfw-apartment-tracker](https://github.com/maupatel/dfw-apartment-tracker) | Automated DFW apartment pricing pipeline. |
 
-A blend of data pipelines and AI-enabled apps: ingest, transform, serve, and put models to work.
+## How I work
 
-## 📫 Reach me
+- Behavior spec first, then golden cases, then code
+- Retrieval metrics separate from generation metrics
+- Refusal is a feature: stale, restricted, or missing data gets named, not invented around
+- Data contracts with freshness, completeness, and grain rules before any agent answers
+- Daily rotation across Data Analyst, Product, Data Science, AI, and RAG themes
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-maupatel-0A66C2?logo=linkedin)](https://www.linkedin.com/in/maupatel)
-[![Email](https://img.shields.io/badge/Email-maulik737%40gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:maulik737@gmail.com)
-[![Website](https://img.shields.io/badge/Website-maupatel.github.io-222?logo=githubpages)](https://maupatel.github.io)
+SQL · Python · dbt-style contracts · RAG evals · agent guardrails · experimentation · GitHub Actions
 
-## 📊 GitHub Stats
+## Reach me
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=maupatel&count_private=true&theme=algolia&hide_border=true&show_icons=true&include_all_commits=true"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=maupatel&theme=algolia&hide_border=true&langs_count=8&layout=compact"/>
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=maupatel&theme=algolia&hide_border=true" height="165" alt="GitHub streak"/>
-</p>
+[LinkedIn](https://www.linkedin.com/in/maupatel) · [Website](https://maupatel.github.io) · maulik737@gmail.com
